@@ -32,9 +32,9 @@ Obsidian 作为 GUI 应用启动时不继承终端 PATH，且 codex 在非 TTY �
 cat > /opt/homebrew/bin/codex-wrapper.sh << 'EOF'
 #!/bin/bash
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
-export HOME="/Users/zhanghui"
-export npm_config_prefix="/Users/zhanghui/.npm-global"
-exec /opt/homebrew/bin/node /Users/zhanghui/.npm-global/bin/codex exec --skip-git-repo-check "$@"
+export HOME="/Users/<your-username>"
+export npm_config_prefix="/Users/<your-username>/.npm-global"
+exec /opt/homebrew/bin/node /Users/<your-username>/.npm-global/bin/codex exec --skip-git-repo-check "$@"
 EOF
 chmod +x /opt/homebrew/bin/codex-wrapper.sh
 ```
@@ -109,14 +109,14 @@ C:\Users\<用户名>\.codex\auth.json
 - 使用 `--output-last-message` 只提取最终回复
 - 强制 UTF-8 输出，防止中文乱码
 
-编译后放置路径示例：`d:\AI-Case-Monitor\obsidian-codex-launcher.exe`
+编译后放置路径示例：`D:\<your-path>\obsidian-codex-launcher.exe`
 
 ### 5. Obsidian 插件设置
 
 | 设置项 | 值 |
 |---|---|
 | Enabled | 开启 |
-| Custom Command | `d:\AI-Case-Monitor\obsidian-codex-launcher.exe` |
+| Custom Command | `D:\<your-path>\obsidian-codex-launcher.exe` |
 | Use ACP Mode | **关闭** |
 
 ### 验证是否正常
